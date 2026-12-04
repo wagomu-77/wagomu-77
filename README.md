@@ -1,2 +1,2 @@
-# wagomu-introduction
-introduction
+# wagomu
+Hi, I am wagomu.
